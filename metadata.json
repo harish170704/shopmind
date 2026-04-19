@@ -1,0 +1,9 @@
+{
+  "name": "ShopMind AI",
+  "description": "A sophisticated AI-driven marketplace featuring intelligent negotiation agents, seller profit-guarding logic, and collaborative multi-user group checkout.",
+  "requestFramePermissions": [
+    "geolocation",
+    "camera",
+    "microphone"
+  ]
+}
